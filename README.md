@@ -12,7 +12,7 @@ From the root of the cloned repository, run:
 docker compose up --build
 ```
 
-Open **http://127.0.0.1:5173**, click **Explore example**, and choose **Ask about my portfolio**. Leave the Compose command running while you try the app. No environment file, external account, API key, or database is needed for this typed demo.
+Open **http://127.0.0.1:5173**, click **Explore example**, and choose **Ask about my portfolio**. The container publishes port 5173 on the Docker host and serves the app on that port. Leave the Compose command running while you try it. No environment file, external account, API key, or database is needed for this typed demo. The [root environment template](.env.example) lists the optional port override.
 
 If port 5173 is busy, choose a free port. For example, in Bash run `PORTFOLIO_LENS_PORT=5174 docker compose up --build` and open **http://127.0.0.1:5174**. In PowerShell set `$env:PORTFOLIO_LENS_PORT = "5174"` before running Compose. To remove the demo container, stop it and run `docker compose down`.
 

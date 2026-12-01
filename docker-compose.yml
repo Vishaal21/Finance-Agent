@@ -2,4 +2,4 @@ services:
   portfolio-lens:
     build: .
     ports:
-      - "127.0.0.1:${PORTFOLIO_LENS_PORT:-5173}:8080"
+      - "${PORTFOLIO_LENS_PORT:-5173}:8080"
