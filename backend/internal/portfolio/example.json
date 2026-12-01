@@ -1,0 +1,25 @@
+{
+  "Origin": "demo",
+  "CapturedAt": "2026-11-27T10:15:00Z",
+  "HoldingsComplete": true,
+  "ReportedTotalPnL": "302.40",
+  "ReportedTotalPnLPercent": "1.76",
+  "Holdings": [
+    { "Instrument": { "ID": "example-arbor", "Symbol": "ARBOR", "Exchange": "NSE" }, "Quantity": "18", "Sector": "Consumer goods",
+      "AverageCost": "690.00", "HoldingsLTP": "745.20", "ReportedPnL": "993.60", "ReportedPnLPercent": "8.00" },
+    { "Instrument": { "ID": "example-indigo", "Symbol": "INDWIND", "Exchange": "NSE" }, "Quantity": "32", "Sector": "Energy",
+      "AverageCost": "150.00", "HoldingsLTP": "128.40", "ReportedPnL": "-691.20", "ReportedPnLPercent": "-14.40" }
+  ],
+  "Quotes": [
+    { "InstrumentID": "example-arbor", "Price": "745.20", "PreviousClose": "750.00", "ObservedAt": "2026-11-27T10:00:00Z" },
+    { "InstrumentID": "example-indigo", "Price": "128.40", "PreviousClose": "127.00", "ObservedAt": "2026-11-27T09:59:00Z" }
+  ],
+  "Valuation": {
+    "Positions": {
+      "example-arbor": { "InvestedCost": "12420.00", "CurrentValue": "13413.60" },
+      "example-indigo": { "InvestedCost": "4800.00", "CurrentValue": "4108.80" }
+    },
+    "InvestedCost": { "Amount": "17220.00", "Partial": false },
+    "CurrentValue": { "Amount": "17522.40", "Partial": false }
+  }
+}
